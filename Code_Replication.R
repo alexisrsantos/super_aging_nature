@@ -36,7 +36,9 @@ library(data.table)
 library(ggplot2)
 library(ggpubr)
 
-setwd("C:/Users/ars39/Dropbox/SuperAging/Nature/")
+#Include setwd location to know where elements are exported to
+#Remove the number sign and insert the link within the parenthesis between quotation marks
+#setwd()
 
 out_dir <- "output"
 dir.create(out_dir, showWarnings = FALSE)
